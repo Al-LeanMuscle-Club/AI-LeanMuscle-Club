@@ -2,6 +2,7 @@
   "schema_version": 3,
   "scoring_version": 3,
   "available_weeks": [
+    "2026-12-07",
     "2026-11-30",
     "2026-11-23",
     "2026-11-16",
@@ -14,9 +15,18 @@
     {
       "schema_version": 3,
       "scoring_version": 3,
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "generated_at": "2026-12-07T09:49:50.846003Z",
+      "participants_count": 0,
+      "leaderboard": []
+    },
+    {
+      "schema_version": 3,
+      "scoring_version": 3,
       "week_start": "2026-11-30",
       "week_end": "2026-12-06",
-      "generated_at": "2026-12-06T08:51:20.521904Z",
+      "generated_at": "2026-12-07T09:49:50.846003Z",
       "participants_count": 0,
       "leaderboard": []
     },
